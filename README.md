@@ -33,9 +33,28 @@ cargo test --workspace
 cargo clippy --workspace --all-targets -- -D warnings
 ```
 
-## 规则源致谢
+## 致谢
 
-- [Mozilla Firefox Query Parameter Stripping](https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/query-stripping/records)（MPL-2.0）
-- [Brave Adblock Lists](https://github.com/brave/adblock-lists)（MPL-2.0）
-- [ClearURLs.xyz](https://clearurls.xyz)（LGPL-3.0）
-- [Untracker App](https://github.com/zhanghai/Untracker)（Apache-2.0）
+本项目的云端规则来源于以下项目：
+
+### Mozilla Firefox Query Parameter Stripping
+
+- 规则来源：https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/query-stripping/records
+- Mozilla Public License 2.0：https://www.mozilla.org/MPL/2.0/
+
+### Brave Adblock Lists
+
+- 规则来源：https://github.com/brave/adblock-lists
+- Mozilla Public License 2.0：https://github.com/brave/adblock-lists/blob/master/LICENSE
+
+### ClearURLs.xyz
+
+- 规则来源：https://rules1.clearurls.xyz/data.minify.json
+- 项目主页：https://clearurls.xyz
+- GNU Lesser General Public License v3.0：https://gitlab.com/ClearURLs/ClearUrls/-/blob/master/LICENSE
+
+### Untracker App
+
+- 规则来源：https://raw.githubusercontent.com/zhanghai/Untracker/master/app/src/main/java/me/zhanghai/android/untracker/BuiltinRuleList.kt
+- 项目主页：https://github.com/zhanghai/Untracker
+- Apache License 2.0：https://github.com/zhanghai/Untracker/blob/master/LICENSE
