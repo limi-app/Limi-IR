@@ -1,0 +1,16 @@
+[package]
+name = "limi-ir-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "CLI tool for compiling, inspecting, cleaning, and benchmarking Limi-IR bundles."
+
+[[bin]]
+name = "limi-ir"
+path = "src/main.rs"
+
+[dependencies]
+limi-ir-adapters = { path = "../limi-ir-adapters" }
+limi-ir-core = { path = "../limi-ir-core" }
+serde_json.workspace = true

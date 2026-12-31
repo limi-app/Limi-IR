@@ -1,0 +1,16 @@
+[package]
+name = "limi-ir-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Declarative Limi IR v1 schema, canonical deduplicating linker, and indexed URL-cleaning runtime."
+
+[dependencies]
+base64.workspace = true
+fancy-regex.workspace = true
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+url.workspace = true

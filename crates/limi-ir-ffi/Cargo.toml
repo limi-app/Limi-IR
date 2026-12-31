@@ -1,0 +1,16 @@
+[package]
+name = "limi-ir-ffi"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "C99 ABI shared/static library exposing Limi-IR for Android (JNI/KMP) and HarmonyOS (N-API/Cangjie)."
+
+[lib]
+name = "limi_ir_ffi"
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[dependencies]
+limi-ir-adapters = { path = "../limi-ir-adapters" }
+limi-ir-core = { path = "../limi-ir-core" }
+serde_json.workspace = true
